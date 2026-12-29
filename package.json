@@ -1,0 +1,17 @@
+{
+  "name": "kuvvet_poc",
+  "version": "1.0.9",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "Proof-of-concept package that reports installation and module-loading metadata to a webhook.",
+  "files": [
+    "index.js",
+    "scripts"
+  ]
+}
